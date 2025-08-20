@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "auto-documenter": {
+      "command": "node",
+      "args": ["/path/to/auto-documenter/src/index.js"],
+      "env": {
+        "AUTO_DOC_DOCS_PATH": "/Users/your-username/auto-docs",
+        "AUTO_DOC_LOG_LEVEL": "info"
+      }
+    }
+  }
+}
