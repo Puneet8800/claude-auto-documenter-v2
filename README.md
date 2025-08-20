@@ -35,7 +35,7 @@ A production-ready MCP (Model Context Protocol) server that provides automatic d
 
 ```bash
 # Clone the repository
-git clone https://github.com/puneet-khanna/claude-auto-documenter-v2.git
+git clone https://github.com/Puneet8800/claude-auto-documenter-v2.git
 cd claude-auto-documenter-v2
 
 # Run the installation script
@@ -288,7 +288,7 @@ We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for deta
 
 ```bash
 # Clone and setup
-git clone https://github.com/puneet-khanna/claude-auto-documenter-v2.git
+git clone https://github.com/Puneet8800/claude-auto-documenter-v2.git
 cd claude-auto-documenter-v2
 npm run setup
 
@@ -319,9 +319,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- **🐛 GitHub Issues**: [Report bugs or request features](https://github.com/puneet-khanna/claude-auto-documenter-v2/issues)
-- **📖 Documentation**: [Full documentation](https://github.com/puneet-khanna/claude-auto-documenter-v2/wiki)
-- **💬 Community**: [Discussions](https://github.com/puneet-khanna/claude-auto-documenter-v2/discussions)
+- **🐛 GitHub Issues**: [Report bugs or request features](https://github.com/Puneet8800/claude-auto-documenter-v2/issues)
+- **📖 Documentation**: [Full documentation](https://github.com/Puneet8800/claude-auto-documenter-v2/wiki)
+- **💬 Community**: [Discussions](https://github.com/Puneet8800/claude-auto-documenter-v2/discussions)
 
 ---
 
