@@ -290,19 +290,12 @@ graph TD
 
 ## Performance Characteristics
 
-### Throughput Metrics
+The system is designed for efficient operation with:
 
-- **Documentation Generation**: <2 seconds per project
-- **File Change Detection**: <100ms response time
-- **Queue Processing**: >1000 tasks/hour
-- **Concurrent Projects**: 100+ projects simultaneously
-
-### Resource Usage
-
-- **Memory**: <50MB steady state
-- **CPU**: <5% during normal operation
-- **Disk I/O**: Optimized batch writes
-- **Network**: Minimal (local MCP communication only)
+- **File Monitoring**: Real-time file system watching
+- **Queue Processing**: Asynchronous task handling  
+- **Documentation Storage**: Organized markdown files
+- **Resource Efficiency**: Minimal overhead for local development
 
 ### Scalability Factors
 
@@ -395,13 +388,12 @@ class CustomStorageBackend {
 - Backup strategies
 - Health checks
 
-### Enterprise Deployment
+### Production Considerations
 
-- Multi-tenant support
-- Centralized configuration
-- Audit logging
-- Performance monitoring
-- High availability setup
+- Configure appropriate file patterns
+- Set resource limits as needed
+- Monitor documentation output
+- Regular maintenance of documentation directory
 
 ---
 

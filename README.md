@@ -5,13 +5,13 @@
 [![Python Version](https://img.shields.io/badge/python-%3E%3D3.8-brightgreen)](https://python.org)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-A production-ready MCP (Model Context Protocol) server that provides automatic documentation generation with task completion hooks for Claude Code. Seamlessly integrates with your development workflow to capture, organize, and document project implementations in real-time.
+An MCP (Model Context Protocol) server that provides automatic documentation generation for Claude Code. Integrates with your development workflow to capture and document project implementations.
 
 ## 🌟 Features
 
 ### 🎯 Core Capabilities
 - **🔮 Automatic Documentation Generation**: Captures project implementations automatically
-- **🎪 Task Completion Hooks**: Triggers documentation on agent and command completion
+- **🎪 Simulation Capabilities**: Test documentation triggers with simulation tools
 - **🌊 File System Watching**: Real-time documentation updates on file changes
 - **🌍 Multi-Project Support**: Manages documentation for multiple projects simultaneously
 - **🎨 Intelligent Context Extraction**: Automatically detects project type and technologies
@@ -21,7 +21,7 @@ A production-ready MCP (Model Context Protocol) server that provides automatic d
 - **⚡ Claude Code Integration**: Native MCP server for seamless Claude Code workflows
 - **🔬 Technology Detection**: Supports Node.js, Python, Rust, Go, and general projects
 - **💎 Configurable Storage**: Flexible documentation storage with environment variables
-- **🏆 Production Ready**: Battle-tested configuration for enterprise deployments
+- **🏆 Open Source**: MIT licensed for community use and collaboration
 
 ## 📋 Prerequisites
 
@@ -66,8 +66,9 @@ Create a `.env` file in the project root:
 # Documentation storage path (default: ~/auto-docs)
 AUTO_DOC_DOCS_PATH=/path/to/your/documentation
 
-# CLI script path (default: ./scripts/auto-documenter-cli.sh)
-AUTO_DOC_CLI_PATH=/path/to/cli/script
+# Additional configuration options (optional)
+# AUTO_DOC_MAX_RETRIES=3
+# AUTO_DOC_RETRY_DELAY=1000
 
 # Claude agents directory (default: ~/.claude/agents)
 CLAUDE_AGENTS_PATH=/path/to/claude/agents
@@ -158,29 +159,23 @@ Test automatic documentation with simulated command completion.
 }
 ```
 
-### 🎣 Automatic Triggers
+### 🎣 Documentation Triggers
 
-The system automatically triggers documentation in these scenarios:
+The system can generate documentation through:
 
-1. **🎭 Agent Completion**: When Claude agents complete tasks
-2. **⚡ Command Execution**: When commands finish execution in Claude Code
-3. **📂 File Changes**: When monitored files are modified (if file watching is enabled)
+1. **📂 File Changes**: When monitored files are modified (if file watching is enabled)
+2. **🎤 Manual Triggers**: Using MCP tools to generate documentation
+3. **🧪 Simulation Tools**: Test agent and command completion scenarios
 
-### 💻 Manual CLI Usage
+### 💻 Using the MCP Tools
 
-```bash
-# Initialize documentation for a project
-./scripts/auto-documenter-cli.sh init my-project
+Once configured in Claude Code, you can use the available MCP tools:
 
-# Document current implementation
-./scripts/auto-documenter-cli.sh document my-project implementation
-
-# Check status
-./scripts/auto-documenter-cli.sh status my-project
-
-# Export documentation
-./scripts/auto-documenter-cli.sh export my-project markdown /output/path
-```
+- `trigger-auto-documentation`: Manually trigger documentation generation
+- `get-documentation-status`: Check the current status
+- `setup-file-watching`: Enable/disable file monitoring
+- `simulate-agent-completion`: Test agent completion scenarios
+- `simulate-command-completion`: Test command completion scenarios
 
 ## 🏗️ Architecture
 
@@ -248,20 +243,12 @@ npm start
 
 ## 📊 Performance
 
-### ⚡ Benchmarks
+The system is designed for efficient operation with:
 
-- **🎬 Documentation Generation**: <2 seconds per project
-- **🌊 File Change Detection**: <100ms response time
-- **⚖️ Queue Processing**: >1000 tasks/hour
-- **💾 Memory Usage**: <50MB steady state
-- **🖥️ CPU Impact**: <5% during normal operation
-
-### 📈 Scalability
-
-- **🌍 Concurrent Projects**: 100+ projects simultaneously
-- **👀 File Watching**: 10,000+ files monitored
-- **💎 Documentation Storage**: Unlimited (depends on disk space)
-- **⚖️ Queue Capacity**: 10,000+ pending tasks
+- **📁 File Watching**: Monitors project files for changes
+- **⚖️ Queue Processing**: Asynchronous task processing
+- **💾 Storage**: Organized markdown documentation files
+- **🔄 Real-time Updates**: Responds to file system events
 
 ## 🛡️ Security
 
@@ -290,21 +277,22 @@ We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for deta
 # Clone and setup
 git clone https://github.com/Puneet8800/claude-auto-documenter-v2.git
 cd claude-auto-documenter-v2
-npm run setup
+npm install
+pip install -r requirements.txt
 
 # Start development server
 npm run dev
 
-# Run tests before committing
-npm test && npm run test:e2e
+# Run tests
+npm test
 ```
 
 ### 📏 Code Standards
 
 - **🟢 JavaScript**: ES2022+ with Node.js modules
 - **🐍 Python**: PEP 8 compliance with type hints
-- **📚 Documentation**: Comprehensive JSDoc and docstrings
-- **🧪 Testing**: 90%+ code coverage required
+- **📚 Documentation**: JSDoc and docstrings where applicable
+- **🧪 Testing**: Basic test coverage included
 
 ## 📄 License
 
