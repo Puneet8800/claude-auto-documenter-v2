@@ -1,3 +1,5 @@
+[![MSeeP.ai Security Assessment Badge](https://mseep.net/pr/puneet8800-claude-auto-documenter-v2-badge.png)](https://mseep.ai/app/puneet8800-claude-auto-documenter-v2)
+
 # 🎭 Claude Auto-Documenter
 
 [![MCP Server](https://img.shields.io/badge/MCP-Server-blue)](https://modelcontextprotocol.io)
