@@ -1,4 +1,4 @@
-# 📚 Claude Auto-Documenter
+# 🎭 Claude Auto-Documenter
 
 [![MCP Server](https://img.shields.io/badge/MCP-Server-blue)](https://modelcontextprotocol.io)
 [![Node.js Version](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen)](https://nodejs.org)
@@ -7,25 +7,25 @@
 
 A production-ready MCP (Model Context Protocol) server that provides automatic documentation generation with task completion hooks for Claude Code. Seamlessly integrates with your development workflow to capture, organize, and document project implementations in real-time.
 
-## ⭐ Features
+## 🌟 Features
 
 ### 🎯 Core Capabilities
-- **🤖 Automatic Documentation Generation**: Captures project implementations automatically
-- **🎣 Task Completion Hooks**: Triggers documentation on agent and command completion
-- **👁️ File System Watching**: Real-time documentation updates on file changes
-- **🏗️ Multi-Project Support**: Manages documentation for multiple projects simultaneously
-- **🧠 Intelligent Context Extraction**: Automatically detects project type and technologies
-- **📦 Queue Management**: Robust queuing system for documentation tasks
+- **🔮 Automatic Documentation Generation**: Captures project implementations automatically
+- **🎪 Task Completion Hooks**: Triggers documentation on agent and command completion
+- **🌊 File System Watching**: Real-time documentation updates on file changes
+- **🌍 Multi-Project Support**: Manages documentation for multiple projects simultaneously
+- **🎨 Intelligent Context Extraction**: Automatically detects project type and technologies
+- **⚖️ Queue Management**: Robust queuing system for documentation tasks
 
-### 🔗 Integrations
+### 🚀 Integrations
 - **⚡ Claude Code Integration**: Native MCP server for seamless Claude Code workflows
-- **🔍 Technology Detection**: Supports Node.js, Python, Rust, Go, and general projects
-- **💾 Configurable Storage**: Flexible documentation storage with environment variables
-- **🏭 Production Ready**: Battle-tested configuration for enterprise deployments
+- **🔬 Technology Detection**: Supports Node.js, Python, Rust, Go, and general projects
+- **💎 Configurable Storage**: Flexible documentation storage with environment variables
+- **🏆 Production Ready**: Battle-tested configuration for enterprise deployments
 
 ## 📋 Prerequisites
 
-- **📟 Node.js**: ≥18.0.0
+- **🟢 Node.js**: ≥18.0.0
 - **🐍 Python**: ≥3.8 (for monitoring scripts)
 - **🎯 Claude Code**: Latest version with MCP support
 
@@ -35,8 +35,8 @@ A production-ready MCP (Model Context Protocol) server that provides automatic d
 
 ```bash
 # Clone the repository
-git clone https://github.com/claude-mechanics/auto-documenter.git
-cd auto-documenter
+git clone https://github.com/puneet-khanna/claude-auto-documenter-v2.git
+cd claude-auto-documenter-v2
 
 # Run the installation script
 chmod +x scripts/install.sh
@@ -105,7 +105,7 @@ Add to your Claude Code MCP configuration (`claude_desktop_config.json`):
 
 Once configured, these tools are available in Claude Code:
 
-#### 📝 `trigger-auto-documentation`
+#### 🎬 `trigger-auto-documentation`
 Manually trigger documentation generation for a project.
 
 ```javascript
@@ -117,7 +117,7 @@ Manually trigger documentation generation for a project.
 }
 ```
 
-#### 📊 `get-documentation-status`
+#### 📈 `get-documentation-status`
 Get current status of the documentation system.
 
 ```javascript
@@ -126,7 +126,7 @@ Get current status of the documentation system.
 }
 ```
 
-#### 👁️ `setup-file-watching`
+#### 👀 `setup-file-watching`
 Enable or disable file system watching for automatic documentation.
 
 ```javascript
@@ -136,7 +136,7 @@ Enable or disable file system watching for automatic documentation.
 }
 ```
 
-#### 🤖 `simulate-agent-completion`
+#### 🎭 `simulate-agent-completion`
 Test automatic documentation with simulated agent completion.
 
 ```javascript
@@ -162,9 +162,9 @@ Test automatic documentation with simulated command completion.
 
 The system automatically triggers documentation in these scenarios:
 
-1. **🤖 Agent Completion**: When Claude agents complete tasks
+1. **🎭 Agent Completion**: When Claude agents complete tasks
 2. **⚡ Command Execution**: When commands finish execution in Claude Code
-3. **📁 File Changes**: When monitored files are modified (if file watching is enabled)
+3. **📂 File Changes**: When monitored files are modified (if file watching is enabled)
 
 ### 💻 Manual CLI Usage
 
@@ -215,10 +215,10 @@ graph TD
 ### 🔧 Key Components
 
 - **🎯 MCP Server (`src/index.js`)**: Main server handling Claude Code integration
-- **🔍 Task Completion Detector (`src/task_completion_detector.py`)**: Monitors for task completion events
+- **🕵️ Task Completion Detector (`src/task_completion_detector.py`)**: Monitors for task completion events
 - **📝 Documentation Pipeline (`src/documentation_pipeline.py`)**: Processes and generates documentation
 - **👁️ File System Watcher**: Real-time monitoring of project files
-- **📦 Queue Manager**: Robust queuing system for documentation tasks
+- **⚖️ Queue Manager**: Robust queuing system for documentation tasks
 
 ## 🧪 Testing
 
@@ -250,18 +250,18 @@ npm start
 
 ### ⚡ Benchmarks
 
-- **📝 Documentation Generation**: <2 seconds per project
-- **⚡ File Change Detection**: <100ms response time
-- **📦 Queue Processing**: >1000 tasks/hour
+- **🎬 Documentation Generation**: <2 seconds per project
+- **🌊 File Change Detection**: <100ms response time
+- **⚖️ Queue Processing**: >1000 tasks/hour
 - **💾 Memory Usage**: <50MB steady state
 - **🖥️ CPU Impact**: <5% during normal operation
 
 ### 📈 Scalability
 
-- **🏗️ Concurrent Projects**: 100+ projects simultaneously
-- **👁️ File Watching**: 10,000+ files monitored
-- **💾 Documentation Storage**: Unlimited (depends on disk space)
-- **📦 Queue Capacity**: 10,000+ pending tasks
+- **🌍 Concurrent Projects**: 100+ projects simultaneously
+- **👀 File Watching**: 10,000+ files monitored
+- **💎 Documentation Storage**: Unlimited (depends on disk space)
+- **⚖️ Queue Capacity**: 10,000+ pending tasks
 
 ## 🛡️ Security
 
@@ -288,8 +288,8 @@ We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for deta
 
 ```bash
 # Clone and setup
-git clone https://github.com/claude-mechanics/auto-documenter.git
-cd auto-documenter
+git clone https://github.com/puneet-khanna/claude-auto-documenter-v2.git
+cd claude-auto-documenter-v2
 npm run setup
 
 # Start development server
@@ -301,7 +301,7 @@ npm test && npm run test:e2e
 
 ### 📏 Code Standards
 
-- **📟 JavaScript**: ES2022+ with Node.js modules
+- **🟢 JavaScript**: ES2022+ with Node.js modules
 - **🐍 Python**: PEP 8 compliance with type hints
 - **📚 Documentation**: Comprehensive JSDoc and docstrings
 - **🧪 Testing**: 90%+ code coverage required
@@ -319,9 +319,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- **🐛 GitHub Issues**: [Report bugs or request features](https://github.com/claude-mechanics/auto-documenter/issues)
-- **📖 Documentation**: [Full documentation](https://github.com/claude-mechanics/auto-documenter/wiki)
-- **💬 Community**: [Discussions](https://github.com/claude-mechanics/auto-documenter/discussions)
+- **🐛 GitHub Issues**: [Report bugs or request features](https://github.com/puneet-khanna/claude-auto-documenter-v2/issues)
+- **📖 Documentation**: [Full documentation](https://github.com/puneet-khanna/claude-auto-documenter-v2/wiki)
+- **💬 Community**: [Discussions](https://github.com/puneet-khanna/claude-auto-documenter-v2/discussions)
 
 ---
 

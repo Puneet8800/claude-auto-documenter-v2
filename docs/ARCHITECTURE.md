@@ -1,4 +1,4 @@
-# 🏗️ Architecture Documentation
+# 🏛️ Architecture Documentation
 
 ## 🎯 System Overview
 
@@ -74,7 +74,7 @@ The main entry point and coordination hub of the system.
 - 🔄 Graceful shutdown handling
 - 🔧 Tool registration and execution
 
-### 2. 🔍 Task Completion Detector (`src/task_completion_detector.py`)
+### 2. 🕵️ Task Completion Detector (`src/task_completion_detector.py`)
 
 Monitors for task completion events within the Claude Code environment.
 
@@ -104,7 +104,7 @@ graph LR
 Real-time monitoring of project files for automatic documentation updates.
 
 **👀 Watch Patterns:**
-- `**/*.js` - 📟 JavaScript files
+- `**/*.js` - 🟢 JavaScript files
 - `**/*.ts` - 📘 TypeScript files
 - `**/*.py` - 🐍 Python files
 - `**/*.md` - 📚 Markdown files
@@ -116,7 +116,7 @@ Real-time monitoring of project files for automatic documentation updates.
 - `dist/**` - 🏗️ Build outputs
 - `build/**` - 🔨 Compilation outputs
 
-### 4. 📦 Documentation Queue Manager
+### 4. ⚖️ Documentation Queue Manager
 
 Manages the asynchronous processing of documentation tasks.
 
@@ -147,7 +147,7 @@ graph TD
 - Retry mechanisms
 - Progress tracking
 
-### 5. Project Context Extractor
+### 5. 🔬 Project Context Extractor
 
 Analyzes project structure and extracts relevant metadata.
 

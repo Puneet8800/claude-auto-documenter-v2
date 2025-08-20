@@ -32,7 +32,7 @@ This project adheres to a code of conduct that promotes a welcoming and inclusiv
 
 Before contributing, ensure you have:
 
-- **📟 Node.js** ≥18.0.0
+- **🟢 Node.js** ≥18.0.0
 - **🐍 Python** ≥3.8
 - **🔧 Git** for version control
 - **🎯 Claude Code** with MCP support (for testing)
@@ -42,8 +42,8 @@ Before contributing, ensure you have:
 1. **🍴 Fork the repository**
    ```bash
    # Fork the repo on GitHub, then clone your fork
-   git clone https://github.com/your-username/auto-documenter.git
-   cd auto-documenter
+   git clone https://github.com/your-username/claude-auto-documenter-v2.git
+   cd claude-auto-documenter-v2
    ```
 
 2. **📦 Install dependencies**
@@ -138,7 +138,7 @@ We use a simplified Git flow:
 - Add integration and end-to-end tests
 - Performance and load testing
 
-### 🔧 Performance
+### ⚡ Performance
 
 - Optimize existing code for better performance
 - Reduce memory usage or CPU consumption
@@ -147,7 +147,7 @@ We use a simplified Git flow:
 
 ## 📝 Coding Standards
 
-### JavaScript/Node.js
+### 🟢 JavaScript/Node.js
 
 - **ES2022+**: Use modern JavaScript features
 - **Modules**: Use ES6 modules (`import`/`export`)

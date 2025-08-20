@@ -1,15 +1,15 @@
-# Usage Examples
+# 🎪 Usage Examples
 
 This document provides practical examples of using the Claude Auto-Documenter in various scenarios.
 
-## Basic Setup Example
+## 🎬 Basic Setup Example
 
-### 1. Installation and Configuration
+### 1. 🛠️ Installation and Configuration
 
 ```bash
 # Clone and install
-git clone https://github.com/claude-mechanics/auto-documenter.git
-cd auto-documenter
+git clone https://github.com/puneet-khanna/claude-auto-documenter-v2.git
+cd claude-auto-documenter-v2
 ./scripts/install.sh
 
 # Configure for your environment
